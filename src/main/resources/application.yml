@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: board
+
+  datasource:
+    driver-class-name: org.mariadb.jdbc.Driver
+    url: jdbc:mariadb://192.168.204.100:3306/mini_board
+    username: root
+    password: qwer1234
+
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    show-sql: true
+
+jwt:
+  secret: yourSecureAndVeryLongSecretKeyExample1234567890HelloWorld
